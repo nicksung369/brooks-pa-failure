@@ -1,0 +1,39 @@
+[+] BTC/USDT:USDT 15m  34560 bar  (2025-04-25 → 2026-04-20)
+[+] detectors: failed_bo_reversal/wedge_reversal/bo_pullback   ctx-gate=ON   T1=0   max_hold=96   risk=40.0U
+
+════════ BTC/USDT:USDT V7 (ctx-gated) ════════
+  跨度:         360.0 天 (34560 bar)
+  检测 setup:   434 (通过 gate)
+  拒 (质量):    2324
+  拒 (gate):    333
+  成交:         434 笔 (W105 / L291 / BE38)
+  胜率:         24.2%
+  总盈亏:       +2429.04 USDT (+60.73%)
+  平均 R/笔:    +0.140R
+  平均盈/亏:    +132.53 / -39.47 USDT
+  Profit Fct:   1.21
+  Max DD:       964.38 USDT (15.29%)
+  各 setup:
+    Wedge Reversal             n=106  win= 33.0%  P&L=+1143.80U
+    Failed BO + Reversal       n= 36  win= 25.0%  P&L=+991.68U
+    Breakout Pullback          n=292  win= 20.9%  P&L=+293.56U
+  出场原因:
+    STOP           286
+    T1+T2           82
+    T1+BE           38
+    TIMEOUT         17
+    T1+TIMEOUT      11
+  市场状态分布 (扫描 bar 数):
+    BULL_CHANNEL     11835
+    BEAR_CHANNEL     11789
+    TRADING_RANGE     1182
+  Gate 拦截 top:
+     123  GATE: BO-PB LONG 需要 BULL env
+     121  GATE: BO-PB SHORT 需要 BEAR env
+      48  GATE: Wedge SHORT 需要 BULL env
+      23  GATE: Wedge LONG 需要 BEAR env
+       4  GATE: bull microchannel (6) ≥ 6
+       4  GATE: bull microchannel (8) ≥ 6
+════════════════════════════════════════════
+
+[✓] 导出 v7_btc_360d.csv

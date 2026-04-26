@@ -1,0 +1,82 @@
+[+] V9 Brooks | TF=15m | bars=34560 | fee=0.040% + slip=0.010% | min_EQ_R=0.15 | grade_risk=True | adv_sim=True | htf_native=False
+════════ BTC/USDT V9 (Brooks PA + Always-In + Trader's Eq) ════════
+  TF:           15m
+  跨度:         34560 bar
+  Cost model:   fee 0.040% + slip 0.010% / side = 0.100% round-trip
+  总手续费:     4047.48 USDT
+  检测 setup:   2859
+  拒 (质量):    303
+  拒 (EQ gate): 8
+  拒 (grade):   83
+  拒 (TightTR): 4769
+  拒 (2-Leg):   19
+  拒 (StrongTrend): 0
+  拒 (LowTime): 4406
+  拒 (TightDay): 10
+  拒 (Priority): 2250
+  Scale-in 次数: 75
+  Dynamic Exit: 3
+  成交:         499 笔 (W168 / L331 / BE0)
+  胜率:         33.7%
+  总盈亏(净):   -3521.08 USDT (-88.03%)
+  平均 R/笔:    -0.176R
+  平均盈/亏:    +64.21 / -43.23 USDT
+  Profit Fct:   0.75
+  Max DD:       4007.71 USDT (100.19%)
+  各 setup:
+    Tight TR Fade                  n=142  win= 35.9%  P&L=-1094.20U
+    2 Failed Attempts → Reversal   n= 92  win= 40.2%  P&L=-366.26U
+    Failed BO + Reversal (V9)      n= 89  win= 31.5%  P&L=-876.41U
+    H2 / L2 (PB count)             n= 63  win= 28.6%  P&L=-512.17U
+    Outside Bar Continuation       n= 37  win= 37.8%  P&L=+144.34U
+    Spike-Channel PB to EMA        n= 21  win= 23.8%  P&L=-236.56U
+    ii Reversal at Extreme         n= 20  win= 20.0%  P&L=-230.22U
+    Trapped Traders → Reverse      n=  7  win= 28.6%  P&L=-135.68U
+    Breakout Pullback (V9)         n=  6  win= 50.0%  P&L=+79.31U
+    HTF Final Reversal             n=  6  win= 50.0%  P&L=+40.65U
+    Double Bottom Pullback         n=  4  win= 25.0%  P&L=-87.59U
+    MA Gap Bar Pullback            n=  3  win=  0.0%  P&L=-157.76U
+    Double Top Bear Flag           n=  3  win=  0.0%  P&L=-80.28U
+    Final Flag Reversal            n=  2  win= 50.0%  P&L=+28.85U
+    HL DB / LH DT in Trend         n=  1  win=  0.0%  P&L=-32.26U
+    LL DB / HH DT (Failed Leg)     n=  1  win=  0.0%  P&L=-47.78U
+    Major Trend Reversal (V9)      n=  1  win=  0.0%  P&L=-0.02U
+    Climactic Reversal             n=  1  win=100.0%  P&L=+42.95U
+  Signal bar grade 分布:
+    grade 3  n= 69  win= 27.5%  P&L=-207.99U
+    grade 4  n=205  win= 31.7%  P&L=-1954.99U
+    grade 5  n=225  win= 37.3%  P&L=-1358.10U
+  AI 状态分布 (top 6):
+    NEUTRAL/conf=1         7440
+    LONG/conf=3            2963
+    SHORT/conf=3           2780
+    SHORT/conf=4           2161
+    LONG/conf=4            1946
+    LONG/conf=5            284
+  时段分布:
+    ASIA_MAIN      4727
+    US_MAIN        4464
+    EU_MAIN        3415
+    US_OVERLAP     2845
+    EU_OPEN        1494
+    US_CLOSE       861
+  Trend Day 类型分布 (top 5):
+    TR             12872
+    TRENDING_TR    4003
+    TREND          534
+    REVERSAL       271
+    RESUMPTION     108
+  EQ gate 拒绝原因 top 5:
+    WT vs AI conflict grade=5                          3
+    WT vs AI conflict grade=4                          2
+    WT vs AI conflict grade=3                          2
+    CT vs strong AI (grade=4) - BLOCK                  1
+  出场原因:
+    STOP           315
+    T1+TRAIL       83
+    T1+T2          57
+    TIMEOUT        34
+    T1+BE          6
+    AI_FLIP        3
+    T1+TIMEOUT     1
+═══════════════════════════════════════════

@@ -1,0 +1,5 @@
+# Core (only standard library + matplotlib for figures)
+matplotlib>=3.7
+
+# Optional — only needed if running --llm-judge
+# requests / urllib is stdlib, no extra install

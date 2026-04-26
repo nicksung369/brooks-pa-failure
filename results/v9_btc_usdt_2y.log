@@ -1,0 +1,84 @@
+[+] V9 Brooks | TF=15m | bars=70160 | fee=0.040% + slip=0.010% | min_EQ_R=0.15 | grade_risk=True | adv_sim=True | htf_native=False
+════════ BTC/USDT V9 (Brooks PA + Always-In + Trader's Eq) ════════
+  TF:           15m
+  跨度:         70160 bar
+  Cost model:   fee 0.040% + slip 0.010% / side = 0.100% round-trip
+  总手续费:     8579.95 USDT
+  检测 setup:   5898
+  拒 (质量):    480
+  拒 (EQ gate): 9
+  拒 (grade):   196
+  拒 (TightTR): 10265
+  拒 (2-Leg):   67
+  拒 (StrongTrend): 0
+  拒 (LowTime): 9081
+  拒 (TightDay): 33
+  拒 (Priority): 4517
+  Scale-in 次数: 153
+  Dynamic Exit: 9
+  成交:         1109 笔 (W356 / L753 / BE0)
+  胜率:         32.1%
+  总盈亏(净):   -8431.33 USDT (-210.78%)
+  平均 R/笔:    -0.190R
+  平均盈/亏:    +65.73 / -42.27 USDT
+  Profit Fct:   0.74
+  Max DD:       8675.85 USDT (216.90%)
+  各 setup:
+    Tight TR Fade                  n=340  win= 30.0%  P&L=-4166.74U
+    2 Failed Attempts → Reversal   n=179  win= 40.2%  P&L=-225.79U
+    Failed BO + Reversal (V9)      n=168  win= 28.0%  P&L=-2370.37U
+    H2 / L2 (PB count)             n=151  win= 30.5%  P&L=-802.42U
+    Outside Bar Continuation       n= 83  win= 39.8%  P&L=+411.04U
+    ii Reversal at Extreme         n= 52  win= 28.8%  P&L=-350.46U
+    Spike-Channel PB to EMA        n= 40  win= 35.0%  P&L=+41.62U
+    Trapped Traders → Reverse      n= 28  win= 28.6%  P&L=-353.97U
+    HTF Final Reversal             n= 13  win= 38.5%  P&L=+106.62U
+    Breakout Pullback (V9)         n= 13  win= 23.1%  P&L=-187.17U
+    MA Gap Bar Pullback            n= 12  win= 25.0%  P&L=-256.97U
+    Double Bottom Pullback         n=  7  win= 28.6%  P&L=-137.41U
+    Double Top Bear Flag           n=  6  win= 16.7%  P&L=-83.54U
+    Climactic Reversal             n=  4  win= 75.0%  P&L=+155.54U
+    Three Pushes Pullback (Wedge Flag) n=  4  win= 25.0%  P&L=-36.13U
+    HL DB / LH DT in Trend         n=  3  win= 33.3%  P&L=+10.11U
+    LL DB / HH DT (Failed Leg)     n=  3  win=  0.0%  P&L=-121.50U
+    Wedge Reversal (V9)            n=  1  win=  0.0%  P&L=-19.64U
+    Final Flag Reversal            n=  1  win=  0.0%  P&L=-44.12U
+    Major Trend Reversal (V9)      n=  1  win=  0.0%  P&L=-0.02U
+  Signal bar grade 分布:
+    grade 3  n=155  win= 29.7%  P&L=-434.69U
+    grade 4  n=511  win= 30.5%  P&L=-4704.40U
+    grade 5  n=443  win= 34.8%  P&L=-3292.24U
+  AI 状态分布 (top 6):
+    NEUTRAL/conf=1         14332
+    LONG/conf=3            6314
+    SHORT/conf=3           5549
+    LONG/conf=4            4985
+    SHORT/conf=4           4446
+    LONG/conf=5            698
+  时段分布:
+    ASIA_MAIN      9902
+    US_MAIN        9030
+    EU_MAIN        7082
+    US_OVERLAP     5914
+    EU_OPEN        3135
+    US_CLOSE       1802
+  Trend Day 类型分布 (top 5):
+    TR             24994
+    TRENDING_TR    8515
+    TREND          2057
+    REVERSAL       844
+    RESUMPTION     406
+  EQ gate 拒绝原因 top 5:
+    CT vs strong AI (grade=4) - BLOCK                  3
+    NEUTRAL grade=4                                    2
+    WT vs AI conflict grade=5                          2
+    WT vs AI conflict grade=3                          2
+  出场原因:
+    STOP           722
+    T1+TRAIL       194
+    T1+T2          118
+    TIMEOUT        59
+    AI_FLIP        9
+    T1+BE          6
+    T1+TIMEOUT     1
+═══════════════════════════════════════════

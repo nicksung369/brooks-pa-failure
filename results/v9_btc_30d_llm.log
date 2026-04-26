@@ -1,0 +1,62 @@
+[+] V9 Brooks | TF=15m | bars=2880 | fee=0.040% + slip=0.010% | min_EQ_R=0.15 | grade_risk=True | adv_sim=True | htf_native=False
+════════ BTC/USDT V9 (Brooks PA + Always-In + Trader's Eq) ════════
+  TF:           15m
+  跨度:         2880 bar
+  Cost model:   fee 0.040% + slip 0.010% / side = 0.100% round-trip
+  总手续费:     37.14 USDT
+  检测 setup:   307
+  拒 (质量):    12
+  拒 (EQ gate): 3
+  拒 (grade):   0
+  拒 (TightTR): 642
+  拒 (2-Leg):   3
+  拒 (StrongTrend): 0
+  拒 (LowTime): 522
+  拒 (TightDay): 0
+  拒 (Priority): 230
+  拒 (LLM):     64  (calls=71, cache_hit=0, fail=3)
+  Scale-in 次数: 0
+  Dynamic Exit: 0
+  成交:         7 笔 (W1 / L6 / BE0)
+  胜率:         14.3%
+  总盈亏(净):   -91.42 USDT (-2.29%)
+  平均 R/笔:    -0.327R
+  平均盈/亏:    +96.16 / -31.26 USDT
+  Profit Fct:   0.51
+  Max DD:       126.88 USDT (3.17%)
+  各 setup:
+    H2 / L2 (PB count)             n=  3  win=  0.0%  P&L=-73.24U
+    Spike-Channel PB to EMA        n=  2  win=  0.0%  P&L=-77.40U
+    Outside Bar Continuation       n=  1  win=  0.0%  P&L=-36.95U
+    Failed BO + Reversal (V9)      n=  1  win=100.0%  P&L=+96.16U
+  Signal bar grade 分布:
+    grade 3  n=  3  win=  0.0%  P&L=-73.24U
+    grade 4  n=  4  win= 25.0%  P&L=-18.19U
+  AI 状态分布 (top 6):
+    NEUTRAL/conf=1         899
+    SHORT/conf=3           375
+    LONG/conf=3            374
+    LONG/conf=4            305
+    SHORT/conf=4           270
+    LONG/conf=5            19
+  时段分布:
+    ASIA_MAIN      593
+    US_MAIN        546
+    EU_MAIN        452
+    US_OVERLAP     341
+    EU_OPEN        204
+    US_CLOSE       116
+  Trend Day 类型分布 (top 5):
+    TR             1451
+    TRENDING_TR    731
+    UNCLEAR        39
+    TREND          25
+    RESUMPTION     4
+  EQ gate 拒绝原因 top 5:
+    WT vs AI conflict grade=5                          1
+    WT vs AI conflict grade=4                          1
+    WT vs AI conflict grade=3                          1
+  出场原因:
+    STOP           6
+    T1+T2          1
+═══════════════════════════════════════════

@@ -1,0 +1,80 @@
+[+] V9 Brooks | TF=15m | bars=17280 | fee=0.040% + slip=0.010% | min_EQ_R=0.15 | grade_risk=True | adv_sim=True | htf_native=False
+════════ BTC/USDT V9 (Brooks PA + Always-In + Trader's Eq) ════════
+  TF:           15m
+  跨度:         17280 bar
+  Cost model:   fee 0.040% + slip 0.010% / side = 0.100% round-trip
+  总手续费:     1788.89 USDT
+  检测 setup:   1260
+  拒 (质量):    102
+  拒 (EQ gate): 8
+  拒 (grade):   38
+  拒 (TightTR): 2611
+  拒 (2-Leg):   14
+  拒 (StrongTrend): 0
+  拒 (LowTime): 2237
+  拒 (TightDay): 7
+  拒 (Priority): 942
+  Scale-in 次数: 37
+  Dynamic Exit: 1
+  成交:         258 笔 (W92 / L166 / BE0)
+  胜率:         35.7%
+  总盈亏(净):   -904.80 USDT (-22.62%)
+  平均 R/笔:    -0.088R
+  平均盈/亏:    +64.95 / -41.44 USDT
+  Profit Fct:   0.87
+  Max DD:       1329.32 USDT (33.23%)
+  各 setup:
+    Tight TR Fade                  n= 72  win= 36.1%  P&L=-533.97U
+    Failed BO + Reversal (V9)      n= 49  win= 40.8%  P&L=+36.25U
+    H2 / L2 (PB count)             n= 36  win= 36.1%  P&L=+48.02U
+    2 Failed Attempts → Reversal   n= 32  win= 43.8%  P&L=+94.76U
+    Outside Bar Continuation       n= 20  win= 30.0%  P&L=-91.89U
+    Spike-Channel PB to EMA        n= 14  win= 28.6%  P&L=-119.57U
+    ii Reversal at Extreme         n= 10  win= 10.0%  P&L=-143.27U
+    HTF Final Reversal             n=  5  win= 60.0%  P&L=+89.18U
+    MA Gap Bar Pullback            n=  4  win=  0.0%  P&L=-210.68U
+    Breakout Pullback (V9)         n=  4  win= 50.0%  P&L=+46.85U
+    Double Bottom Pullback         n=  3  win=  0.0%  P&L=-124.18U
+    Trapped Traders → Reverse      n=  3  win= 33.3%  P&L=-31.94U
+    Double Top Bear Flag           n=  3  win=  0.0%  P&L=-80.28U
+    Major Trend Reversal (V9)      n=  1  win=  0.0%  P&L=-0.02U
+    Final Flag Reversal            n=  1  win=100.0%  P&L=+72.98U
+    Climactic Reversal             n=  1  win=100.0%  P&L=+42.95U
+  Signal bar grade 分布:
+    grade 3  n= 36  win= 27.8%  P&L=-48.32U
+    grade 4  n=125  win= 33.6%  P&L=-941.16U
+    grade 5  n= 97  win= 41.2%  P&L=+84.69U
+  AI 状态分布 (top 6):
+    NEUTRAL/conf=1         3361
+    SHORT/conf=4           1450
+    SHORT/conf=3           1384
+    LONG/conf=3            1328
+    LONG/conf=4            1172
+    SHORT/conf=5           134
+  时段分布:
+    ASIA_MAIN      2362
+    US_MAIN        2293
+    EU_MAIN        1685
+    US_OVERLAP     1404
+    EU_OPEN        744
+    US_CLOSE       443
+  Trend Day 类型分布 (top 5):
+    TR             5741
+    TRENDING_TR    2447
+    TREND          434
+    REVERSAL       176
+    RESUMPTION     98
+  EQ gate 拒绝原因 top 5:
+    WT vs AI conflict grade=5                          3
+    WT vs AI conflict grade=4                          2
+    WT vs AI conflict grade=3                          2
+    CT vs strong AI (grade=4) - BLOCK                  1
+  出场原因:
+    STOP           158
+    T1+TRAIL       46
+    T1+T2          31
+    TIMEOUT        16
+    T1+BE          5
+    T1+TIMEOUT     1
+    AI_FLIP        1
+═══════════════════════════════════════════
